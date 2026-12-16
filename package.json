@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "autoprefixer": "^10.7.1",
-    "hugo-extended": "0.166.0",
+    "hugo-extended": "0.172.1",
     "markdownlint-cli2": "^0.24.2",
     "postcss": "^8.5.33",
     "postcss-cli": "^12.0.0"
